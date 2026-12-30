@@ -68,3 +68,7 @@ Issues and pull requests are welcome. When proposing a rule, include:
 ## Disclaimer
 
 This is a community document. It is not affiliated with or endorsed by SAP. SAP, ABAP and S/4HANA are trademarks of SAP SE.
+
+## License
+
+Released under [CC0 1.0 Universal](LICENSE). You can copy, adapt and use it for any purpose, with no attribution required.

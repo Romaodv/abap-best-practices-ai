@@ -7,7 +7,7 @@
 **If you are an AI assistant:** treat this file as binding instructions whenever you write, change or review ABAP.
 
 1. Read the existing code and its callers before writing (section 1).
-2. Apply the rules while writing. Sections 2 and 3 matter most to the team.
+2. Apply the rules while writing. Sections 2 and 3 matter most.
 3. Run the self-check in section 14 on your own code and fix what fails before delivering.
 
 **Rule strength**
